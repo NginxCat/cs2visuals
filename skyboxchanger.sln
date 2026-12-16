@@ -1,0 +1,27 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "skyboxchanger", "skyboxchanger.vcxproj", "{A3D24F33-6F11-4777-B1AA-05C1BA2DE3EE}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "injector", "injector.vcxproj", "{B88B4B8B-A3B2-4EBB-8CCB-B82CB88CA8B8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A3D24F33-6F11-4777-B1AA-05C1BA2DE3EE}.Debug|x64.ActiveCfg = Debug|x64
+		{A3D24F33-6F11-4777-B1AA-05C1BA2DE3EE}.Debug|x64.Build.0 = Debug|x64
+		{A3D24F33-6F11-4777-B1AA-05C1BA2DE3EE}.Release|x64.ActiveCfg = Release|x64
+		{A3D24F33-6F11-4777-B1AA-05C1BA2DE3EE}.Release|x64.Build.0 = Release|x64
+		{B88B4B8B-A3B2-4EBB-8CCB-B82CB88CA8B8}.Debug|x64.ActiveCfg = Debug|x64
+		{B88B4B8B-A3B2-4EBB-8CCB-B82CB88CA8B8}.Debug|x64.Build.0 = Debug|x64
+		{B88B4B8B-A3B2-4EBB-8CCB-B82CB88CA8B8}.Release|x64.ActiveCfg = Release|x64
+		{B88B4B8B-A3B2-4EBB-8CCB-B82CB88CA8B8}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
